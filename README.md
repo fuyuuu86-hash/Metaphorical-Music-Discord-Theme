@@ -11,7 +11,7 @@ blurred translucent panels, and rounded UI elements. It is built on
 ## Installation
 
 1.  Install [BetterDiscord](https://betterdiscord.app/).
-2.  Download `Translucence-Nujabes-Greenfinal.css` from this repository.
+2.  Download `Metaphorical-Music-Nujabes.theme.css` from this repository.
 3.  In Discord, open **User Settings → Themes → Open Themes Folder**.
 4.  Move the downloaded CSS file into the themes folder.
 5.  Return to Discord and enable **Metaphorical Music Nujabes Theme**.
