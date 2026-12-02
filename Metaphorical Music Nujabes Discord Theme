@@ -1,0 +1,127 @@
+/**
+ * @name Metaphorical Music Nujabes Theme
+ * @version 1.0.0
+ * @description A Metaphorical Music Discord theme
+ * @author Fuyuu__
+ * @website https://github.com/fuyuuu86-hash
+ * @donate https://paypal.me/Nono40525
+ */
+
+@import url(https://raw.githubusercontent.com/fuyuuu86-hash/discord-theme/main/source.css);
+
+:root {
+	/* APP ELEMENTS */
+	/* Image hébergée sur GitHub (lien permanent) */
+	/* Assombrissement et vignette : réglages (ils font partie du fond, donc SOUS l'interface) */
+	--dim: 0.08;        /* assombrit le fond : monte pour baisser la luminosité */
+	--vignette: 0.38;   /* force de la vignette des coins du bas : 0 = aucune */
+	--app-bg:
+		radial-gradient(ellipse 42% 48% at 0% 100%, hsl(105 35% 8% / var(--vignette)) 0%, transparent 100%),
+		radial-gradient(ellipse 42% 48% at 100% 100%, hsl(105 35% 8% / var(--vignette)) 0%, transparent 100%),
+		linear-gradient(hsl(85 30% 8% / var(--dim)), hsl(85 30% 8% / var(--dim))),
+		url("https://raw.githubusercontent.com/fuyuuu86-hash/discord-theme/main/images.jpg");
+	--app-blur: 8px;
+	--app-margin: 8px;
+	--app-radius: 14px;
+
+	/* ACCENT HSL AND TEXT COLOR SETTINGS (olive sombre, comme l'icône de la cible) */
+	--accent-hue: 76;
+	--accent-saturation: 34%;
+	--accent-lightness: 30%;
+	--accent-opacity: 0.90;
+	--accent-text-color: hsl(60,45%,90%);
+
+	/* SIDEBARS AND CHAT AREA COLOR SETTINGS
+	   Voile vert sauge : assombrit et désature le tableau comme sur la cible */
+	--sidebar-color: hsl(74,14%,63%,0.70);
+	--main-content-color: hsl(80,12%,63%,0.50);
+
+	/* MESSAGE SETTINGS */
+	--message-color: hsl(75,14%,68%,0.46);
+	--message-color-hover: hsl(75,16%,72%,0.60);
+	--message-radius: 18px;
+	--message-padding-top: 8px;
+	--message-padding-side: 8px;
+
+	/* REPLY HSL COLOR SETTINGS */
+	--reply-hue: 350;
+	--reply-saturation: 30%;
+	--reply-lightness: 40%;
+	--reply-opacity: 1;
+
+	/* TEXTAREA SETTINGS */
+	--textarea-color: 172,180,145;
+	--textarea-alpha: 0.66;
+	--textarea-alpha-focus: 0.80;
+	--textarea-text-color: hsl(75,16%,16%);
+	--textarea-radius: 28px;
+
+	/* CARD SETTINGS */
+	--card-color: hsl(74,14%,66%,0.58);
+	--card-color-hover: hsl(74,16%,71%,0.72);
+	--card-color-select: hsl(76,30%,48%,0.45);
+	--card-radius: 18px;
+
+	/* BUTTON SETTINGS */
+	--button-height: 32px;
+	--button-padding: 16px;
+	--button-action-color: hsl(60,45%,90%);
+	--button-radius: 16px;
+
+	/* POPOUT SETTINGS */
+	--popout-color: hsl(74,16%,72%,0.94);
+	--popout-blur: 12px;
+	--popout-radius: 18px;
+	--popout-shadow: 0 16px 32px hsl(80,20%,15%,0.30);
+	--popout-shadow-border: inset 0 1px 1px hsl(0,0%,100%,0.40), inset 0 -1px 2px hsl(80,20%,25%,0.18), inset 0 0 0 1px hsl(80,20%,100%,0.20);
+
+	/* LIQUID GLASS SETTINGS */
+	--light-angle: 40deg;
+
+	/*--liquid-glass-shadow: none;*/
+}
+
+@supports (color: color-mix(in lch, red, blue)) {
+	.theme-dark,
+	.theme-light {
+		/* TEXT COLOR SETTINGS */
+		--text-primary: hsl(75,18%,12%);
+		--text-secondary: hsl(75,12%,24%);
+		--text-default: hsl(75,14%,17%);
+		--text-normal: hsl(75,14%,17%);
+		--text-muted: hsl(75,9%,32%);
+		--text-subtle: hsl(75,9%,34%);
+		--text-tertiary: hsl(75,9%,36%);
+		--text-low-contrast: hsl(75,9%,36%);
+		--input-placeholder-text-default: hsl(75,8%,38%);
+		--header-primary: hsl(75,22%,10%);
+		--header-secondary: hsl(75,12%,24%);
+		--channels-default: hsl(75,10%,28%);
+		--channel-icon: hsl(76,22%,26%);
+		--text-strong: hsl(75,25%,8%);
+
+		/* ICON COLOR SETTINGS */
+		--icon-primary: hsl(75,16%,18%);
+		--icon-secondary: hsl(75,10%,28%);
+		--icon-tertiary: hsl(76,12%,34%);
+
+		/* INTERACTIVE COLOR SETTINGS */
+		--interactive-normal: hsl(75,10%,26%);
+		--interactive-hover: hsl(75,22%,12%);
+		--interactive-active: hsl(75,28%,8%);
+		--interactive-muted: hsl(75,8%,30%);
+		--text-positive: hsl(110,50%,18%);
+
+		/* BACKGROUND MODIFIER SETTINGS (survol/sélection plus clairs que le panneau) */
+		--background-modifier-hover: hsl(70,30%,96%,0.16);
+		--background-modifier-active: hsl(70,30%,96%,0.22);
+		--background-modifier-selected: hsl(70,30%,96%,0.28);
+		--background-modifier-accent: hsl(75,25%,25%,0.12);
+		--background-primary: transparent;
+
+		/* ACCENT COLORED TEXT AND LINK SETTINGS */
+		--text-brand: hsl(var(--accent-hsl));
+		--text-link: hsl(var(--accent-hsl));
+	}
+}
+
