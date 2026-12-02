@@ -19,7 +19,7 @@
 		radial-gradient(ellipse 42% 48% at 0% 100%, hsl(105 35% 8% / var(--vignette)) 0%, transparent 100%),
 		radial-gradient(ellipse 42% 48% at 100% 100%, hsl(105 35% 8% / var(--vignette)) 0%, transparent 100%),
 		linear-gradient(hsl(85 30% 8% / var(--dim)), hsl(85 30% 8% / var(--dim))),
-		url("https://raw.githubusercontent.com/fuyuuu86-hash/discord-theme/main/images.jpg");
+		url("https://raw.githubusercontent.com/fuyuuu86-hash/Metaphorical-Music-Discord-Theme/main/images.jpg");
 	--app-blur: 8px;
 	--app-margin: 8px;
 	--app-radius: 14px;
